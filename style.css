@@ -1,0 +1,68 @@
+/* Remove .container because we are using Bootstrap utilities */
+html, body {
+  margin: 0;
+  height: 100%;
+  background-color: #080145;
+}
+
+.bracket-wrapper {
+  position: relative;
+  width: 400px;   
+  height: 280px;  
+}
+
+.bracket {
+  width: 100%;
+  height: 100%;
+}
+
+.initial {
+  position: absolute;
+  font-family: 'Rajdhani', sans-serif; 
+  font-weight: 500; 
+  font-size: 55px;  
+  margin: 0;
+  color: currentColor;
+
+  text-shadow:
+    1px 0 currentColor,
+   -1px 0 currentColor,
+    0 1px currentColor,
+    0 -1px currentColor,
+    1px 1px currentColor,
+   -1px -1px currentColor,
+    2px 0 currentColor,
+   -2px 0 currentColor,
+    0 2px currentColor,
+    0 -2px currentColor;
+}
+
+.initial-b {
+  top: 65px;      
+  left: 65%;
+  transform: translateX(-50%);
+  color: #3FE197;
+}
+
+.initial-v {
+  bottom: 50px;   
+  left: 35%;
+  transform: translateX(-50%);
+  color: #FFD93A;
+}
+
+.brand-name {
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 85px;  
+  margin: 0;
+  letter-spacing: 6px;
+}
+
+.slogan {
+  color: #3FE197;
+  font-family: "Lato", sans-serif;
+  font-size: 36px;  
+  margin: 0;
+  letter-spacing: 12px;
+}
